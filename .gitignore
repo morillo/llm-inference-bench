@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+infra/.terraform/
+infra/.terraform.lock.hcl
+infra/*.tfstate
+infra/*.tfstate.backup
+infra/terraform.tfvars
+infra/keys/
+infra/*.tfstate.*
+infra/budget/notifications.json

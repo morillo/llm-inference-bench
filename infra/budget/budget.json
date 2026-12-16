@@ -1,0 +1,6 @@
+{
+  "BudgetName": "llm-inference-bench",
+  "BudgetLimit": { "Amount": "25", "Unit": "USD" },
+  "TimeUnit": "MONTHLY",
+  "BudgetType": "COST"
+}
