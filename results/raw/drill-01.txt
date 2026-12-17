@@ -1,0 +1,10 @@
+== drill 01: --max-model-len 32768 at --gpu-memory-utilization 0.70 ==
+(EngineCore pid=11185) ERROR 12-17 02:25:31 [core.py:1808]     raise ValueError(
+(EngineCore pid=11185) ERROR 12-17 02:25:31 [core.py:1808] ValueError: No available memory for the cache blocks. The KV cache gets what is left after the model and its activations within `gpu_memory_utilization`=0.7; increase it (with the extensible KV cache it defaults to 1.0) or decrease `max_model_len` or `max_num_seqs`. See https://docs.vllm.ai/en/latest/configuration/conserving_memory/ for more details.
+    _check_enough_kv_cache_memory(builder, vllm_config, groups, avail_mem)
+  File "/home/ubuntu/llm-inference-bench/.venv/lib/python3.12/site-packages/vllm/v1/core/kv_cache_planning.py", line 108, in _check_enough_kv_cache_memory
+    raise ValueError(
+ValueError: No available memory for the cache blocks. The KV cache gets what is left after the model and its activations within `gpu_memory_utilization`=0.7; increase it (with the extensible KV cache it defaults to 1.0) or decrease `max_model_len` or `max_num_seqs`. See https://docs.vllm.ai/en/latest/configuration/conserving_memory/ for more details.
+    raise RuntimeError(
+RuntimeError: Engine core initialization failed. See root cause above. Failed core proc(s): {}
+== fix: --max-model-len 4096, or raise --gpu-memory-utilization, or --quantization fp8 ==

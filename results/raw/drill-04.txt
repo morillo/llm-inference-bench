@@ -1,0 +1,93 @@
+== dcgmi discovery ==
+1 GPU found (Active).
++--------+----------------------------------------------------------------------+
+| GPU ID | Device Information                                                   |
++--------+----------------------------------------------------------------------+
+| 0      | Name: NVIDIA L4                                                      |
+|        | PCI Bus ID: 00000000:31:00.0                                         |
+|        | Device UUID: GPU-06d968c1-1a55-df32-08c0-2f36ce512cdd                |
++--------+----------------------------------------------------------------------+
+0 NvSwitches found.
++-----------+----------------------------------------------------------------------+
+| Switch ID | Device Information                                                   |
++-----------+----------------------------------------------------------------------+
++-----------+----------------------------------------------------------------------+
+0 ConnectX found.
++----------+----------------------------------------------------------------------+
+| ConnectX | Device Information                                                   |
++----------+----------------------------------------------------------------------+
++----------+----------------------------------------------------------------------+
+0 CPUs found.
++--------+----------------------------------------------------------------------+
+| CPU ID | Device Information                                                   |
++--------+----------------------------------------------------------------------+
++--------+----------------------------------------------------------------------+
+== dcgmi diag -r 1 (quick) ==
+Successfully ran diagnostic for group.
++---------------------------+------------------------------------------------+
+| Diagnostic                | Result                                         |
++===========================+================================================+
+|-----  Metadata  ----------+------------------------------------------------|
+| DCGM Version              | 4.8.0                                          |
+| Driver Version Detected   | 620.70.10                                      |
+| GPU Device IDs Detected   | 27b8                                           |
+|-----  Deployment  --------+------------------------------------------------|
+| software                  | Pass                                           |
+|                           | GPU0: Pass                                     |
++---------------------------+------------------------------------------------+
+== 10 samples at 1 s: GPU util, FB used MiB, GR engine active, DRAM active ==
+#Entity         203               252               1001         1005         
+ID                                                                            
+GPU 0           0                 0                 0.000        0.000        
+GPU 0           0                 0                 0.000        0.000        
+GPU 0           0                 0                 0.000        0.000        
+GPU 0           0                 0                 0.000        0.000        
+GPU 0           0                 0                 0.000        0.000        
+GPU 0           0                 0                 0.000        0.000        
+GPU 0           0                 0                 0.000        0.000        
+GPU 0           0                 0                 0.000        0.000        
+GPU 0           0                 0                 0.000        0.000        
+GPU 0           0                 0                 0.000        0.000        
+== ECC / retired pages / row remapper ==
+
+==============NVSMI LOG==============
+
+Timestamp                                              : Thu Dec 17 01:38:56 2026
+Driver Version                                         : 620.70.10 [Deprecated; will be removed in CUDA 14.0. Use KMD Version instead]
+CUDA Version                                           : 13.5 [Deprecated; will be removed in CUDA 14.0. Use CUDA UMD Version instead]
+KMD Version                                            : 620.70.10
+CUDA UMD Version                                       : 13.5
+
+Attached GPUs                                          : 1
+GPU 00000000:31:00.0
+    ECC Mode
+        Current                                        : Enabled
+        Pending                                        : Enabled
+    ECC Errors
+        Volatile
+            SRAM Correctable                           : 0
+            SRAM Uncorrectable Parity                  : 0
+            SRAM Uncorrectable SEC-DED                 : 0
+            DRAM Correctable                           : 0
+            DRAM Uncorrectable                         : 0
+        Aggregate
+            SRAM Correctable                           : 0
+            SRAM Uncorrectable Parity                  : 0
+            SRAM Uncorrectable SEC-DED                 : 0
+            DRAM Correctable                           : 0
+            DRAM Uncorrectable                         : 0
+            SRAM Threshold Exceeded                    : No
+        Aggregate Uncorrectable SRAM Sources
+            SRAM L2                                    : 0
+            SRAM SM                                    : 0
+            SRAM Microcontroller                       : 0
+            SRAM PCIE                                  : 0
+            SRAM Other                                 : 0
+        Channel Repair Pending                         : No
+        TPC Repair Pending                             : No
+        Unrepairable Memory                            : N/A
+    Retired Pages
+        Single Bit ECC                                 : N/A
+        Double Bit ECC                                 : N/A
+== Xid events in the kernel log (expected: none) ==
+none

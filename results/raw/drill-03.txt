@@ -1,0 +1,29 @@
+(EngineCore pid=8091) INFO 12-17 01:23:02 [kv_cache_utils.py:1218] GPU KV cache size: 23,552 tokens, Maximum concurrency for 4,096 tokens per request: 5.75x
+Maximum request concurrency:             64        
+Benchmark duration (s):                  279.55    
+Total input tokens:                      262144    
+Total generated tokens:                  32768     
+Request throughput (req/s):              0.46      
+Output token throughput (tok/s):         117.22    
+Peak output token throughput (tok/s):    176.00    
+Peak concurrent requests:                67.00     
+Total token throughput (tok/s):          1054.94   
+---------------Time to First Token----------------
+Mean TTFT (ms):                          87416.65  
+Median TTFT (ms):                        111599.54 
+P50 TTFT (ms):                           111599.54 
+P99 TTFT (ms):                           130605.74 
+-----Time per Output Token (excl. 1st token)------
+Mean TPOT (ms):                          80.93     
+Median TPOT (ms):                        78.89     
+P50 TPOT (ms):                           78.89     
+P99 TPOT (ms):                           131.18    
+---------------Inter-token Latency----------------
+Mean ITL (ms):                           80.93     
+Median ITL (ms):                         63.69     
+P50 ITL (ms):                            63.69     
+P99 ITL (ms):                            560.71    
+==================================================
+== preemption counter, last sample ==
+vllm:num_preemptions_total{engine="0",model_name="bench"} 12.0
+preemption log lines: 12

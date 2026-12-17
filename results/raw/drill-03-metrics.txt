@@ -1,0 +1,406 @@
+01:23:04
+vllm:num_requests_running{engine="0",model_name="bench"} 0.0
+vllm:num_requests_waiting{engine="0",model_name="bench"} 0.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="capacity"} 0.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="deferred"} 0.0
+vllm:kv_cache_usage_perc{engine="0",model_name="bench"} 0.0
+vllm:num_preemptions_total{engine="0",model_name="bench"} 0.0
+01:23:09
+vllm:num_requests_running{engine="0",model_name="bench"} 0.0
+vllm:num_requests_waiting{engine="0",model_name="bench"} 0.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="capacity"} 0.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="deferred"} 0.0
+vllm:kv_cache_usage_perc{engine="0",model_name="bench"} 0.0
+vllm:num_preemptions_total{engine="0",model_name="bench"} 0.0
+01:23:14
+vllm:num_requests_running{engine="0",model_name="bench"} 0.0
+vllm:num_requests_waiting{engine="0",model_name="bench"} 0.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="capacity"} 0.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="deferred"} 0.0
+vllm:kv_cache_usage_perc{engine="0",model_name="bench"} 0.0
+vllm:num_preemptions_total{engine="0",model_name="bench"} 0.0
+01:23:19
+vllm:num_requests_running{engine="0",model_name="bench"} 10.0
+vllm:num_requests_waiting{engine="0",model_name="bench"} 54.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="capacity"} 54.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="deferred"} 0.0
+vllm:kv_cache_usage_perc{engine="0",model_name="bench"} 0.8937329700272479
+vllm:num_preemptions_total{engine="0",model_name="bench"} 0.0
+01:23:24
+vllm:num_requests_running{engine="0",model_name="bench"} 10.0
+vllm:num_requests_waiting{engine="0",model_name="bench"} 54.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="capacity"} 54.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="deferred"} 0.0
+vllm:kv_cache_usage_perc{engine="0",model_name="bench"} 0.9264305177111717
+vllm:num_preemptions_total{engine="0",model_name="bench"} 1.0
+01:23:29
+vllm:num_requests_running{engine="0",model_name="bench"} 10.0
+vllm:num_requests_waiting{engine="0",model_name="bench"} 54.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="capacity"} 54.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="deferred"} 0.0
+vllm:kv_cache_usage_perc{engine="0",model_name="bench"} 0.9536784741144414
+vllm:num_preemptions_total{engine="0",model_name="bench"} 1.0
+01:23:34
+vllm:num_requests_running{engine="0",model_name="bench"} 10.0
+vllm:num_requests_waiting{engine="0",model_name="bench"} 54.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="capacity"} 54.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="deferred"} 0.0
+vllm:kv_cache_usage_perc{engine="0",model_name="bench"} 0.9809264305177112
+vllm:num_preemptions_total{engine="0",model_name="bench"} 1.0
+01:23:39
+vllm:num_requests_running{engine="0",model_name="bench"} 9.0
+vllm:num_requests_waiting{engine="0",model_name="bench"} 53.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="capacity"} 53.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="deferred"} 0.0
+vllm:kv_cache_usage_perc{engine="0",model_name="bench"} 0.8147138964577657
+vllm:num_preemptions_total{engine="0",model_name="bench"} 1.0
+01:23:44
+vllm:num_requests_running{engine="0",model_name="bench"} 11.0
+vllm:num_requests_waiting{engine="0",model_name="bench"} 53.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="capacity"} 53.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="deferred"} 0.0
+vllm:kv_cache_usage_perc{engine="0",model_name="bench"} 0.9918256130790191
+vllm:num_preemptions_total{engine="0",model_name="bench"} 1.0
+01:23:49
+vllm:num_requests_running{engine="0",model_name="bench"} 10.0
+vllm:num_requests_waiting{engine="0",model_name="bench"} 54.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="capacity"} 54.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="deferred"} 0.0
+vllm:kv_cache_usage_perc{engine="0",model_name="bench"} 0.9482288828337875
+vllm:num_preemptions_total{engine="0",model_name="bench"} 2.0
+01:23:54
+vllm:num_requests_running{engine="0",model_name="bench"} 10.0
+vllm:num_requests_waiting{engine="0",model_name="bench"} 54.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="capacity"} 54.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="deferred"} 0.0
+vllm:kv_cache_usage_perc{engine="0",model_name="bench"} 0.9754768392370572
+vllm:num_preemptions_total{engine="0",model_name="bench"} 2.0
+01:23:59
+vllm:num_requests_running{engine="0",model_name="bench"} 9.0
+vllm:num_requests_waiting{engine="0",model_name="bench"} 53.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="capacity"} 53.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="deferred"} 0.0
+vllm:kv_cache_usage_perc{engine="0",model_name="bench"} 0.8392370572207084
+vllm:num_preemptions_total{engine="0",model_name="bench"} 2.0
+01:24:04
+vllm:num_requests_running{engine="0",model_name="bench"} 11.0
+vllm:num_requests_waiting{engine="0",model_name="bench"} 53.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="capacity"} 53.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="deferred"} 0.0
+vllm:kv_cache_usage_perc{engine="0",model_name="bench"} 0.9945504087193461
+vllm:num_preemptions_total{engine="0",model_name="bench"} 2.0
+01:24:09
+vllm:num_requests_running{engine="0",model_name="bench"} 10.0
+vllm:num_requests_waiting{engine="0",model_name="bench"} 54.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="capacity"} 54.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="deferred"} 0.0
+vllm:kv_cache_usage_perc{engine="0",model_name="bench"} 0.9318801089918256
+vllm:num_preemptions_total{engine="0",model_name="bench"} 3.0
+01:24:14
+vllm:num_requests_running{engine="0",model_name="bench"} 10.0
+vllm:num_requests_waiting{engine="0",model_name="bench"} 54.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="capacity"} 54.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="deferred"} 0.0
+vllm:kv_cache_usage_perc{engine="0",model_name="bench"} 0.9509536784741144
+vllm:num_preemptions_total{engine="0",model_name="bench"} 3.0
+01:24:19
+vllm:num_requests_running{engine="0",model_name="bench"} 9.0
+vllm:num_requests_waiting{engine="0",model_name="bench"} 53.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="capacity"} 53.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="deferred"} 0.0
+vllm:kv_cache_usage_perc{engine="0",model_name="bench"} 0.8583106267029973
+vllm:num_preemptions_total{engine="0",model_name="bench"} 3.0
+01:24:24
+vllm:num_requests_running{engine="0",model_name="bench"} 11.0
+vllm:num_requests_waiting{engine="0",model_name="bench"} 53.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="capacity"} 53.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="deferred"} 0.0
+vllm:kv_cache_usage_perc{engine="0",model_name="bench"} 0.997275204359673
+vllm:num_preemptions_total{engine="0",model_name="bench"} 3.0
+01:24:29
+vllm:num_requests_running{engine="0",model_name="bench"} 10.0
+vllm:num_requests_waiting{engine="0",model_name="bench"} 54.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="capacity"} 54.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="deferred"} 0.0
+vllm:kv_cache_usage_perc{engine="0",model_name="bench"} 0.9264305177111717
+vllm:num_preemptions_total{engine="0",model_name="bench"} 4.0
+01:24:34
+vllm:num_requests_running{engine="0",model_name="bench"} 10.0
+vllm:num_requests_waiting{engine="0",model_name="bench"} 54.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="capacity"} 54.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="deferred"} 0.0
+vllm:kv_cache_usage_perc{engine="0",model_name="bench"} 0.9536784741144414
+vllm:num_preemptions_total{engine="0",model_name="bench"} 4.0
+01:24:39
+vllm:num_requests_running{engine="0",model_name="bench"} 10.0
+vllm:num_requests_waiting{engine="0",model_name="bench"} 54.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="capacity"} 54.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="deferred"} 0.0
+vllm:kv_cache_usage_perc{engine="0",model_name="bench"} 0.9809264305177112
+vllm:num_preemptions_total{engine="0",model_name="bench"} 4.0
+01:24:44
+vllm:num_requests_running{engine="0",model_name="bench"} 9.0
+vllm:num_requests_waiting{engine="0",model_name="bench"} 53.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="capacity"} 53.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="deferred"} 0.0
+vllm:kv_cache_usage_perc{engine="0",model_name="bench"} 0.8119891008174387
+vllm:num_preemptions_total{engine="0",model_name="bench"} 4.0
+01:24:49
+vllm:num_requests_running{engine="0",model_name="bench"} 11.0
+vllm:num_requests_waiting{engine="0",model_name="bench"} 53.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="capacity"} 53.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="deferred"} 0.0
+vllm:kv_cache_usage_perc{engine="0",model_name="bench"} 0.989100817438692
+vllm:num_preemptions_total{engine="0",model_name="bench"} 4.0
+01:24:54
+vllm:num_requests_running{engine="0",model_name="bench"} 10.0
+vllm:num_requests_waiting{engine="0",model_name="bench"} 54.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="capacity"} 54.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="deferred"} 0.0
+vllm:kv_cache_usage_perc{engine="0",model_name="bench"} 0.9536784741144414
+vllm:num_preemptions_total{engine="0",model_name="bench"} 5.0
+01:24:59
+vllm:num_requests_running{engine="0",model_name="bench"} 10.0
+vllm:num_requests_waiting{engine="0",model_name="bench"} 54.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="capacity"} 54.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="deferred"} 0.0
+vllm:kv_cache_usage_perc{engine="0",model_name="bench"} 0.9809264305177112
+vllm:num_preemptions_total{engine="0",model_name="bench"} 5.0
+01:25:04
+vllm:num_requests_running{engine="0",model_name="bench"} 9.0
+vllm:num_requests_waiting{engine="0",model_name="bench"} 53.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="capacity"} 53.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="deferred"} 0.0
+vllm:kv_cache_usage_perc{engine="0",model_name="bench"} 0.8365122615803815
+vllm:num_preemptions_total{engine="0",model_name="bench"} 5.0
+01:25:09
+vllm:num_requests_running{engine="0",model_name="bench"} 11.0
+vllm:num_requests_waiting{engine="0",model_name="bench"} 53.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="capacity"} 53.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="deferred"} 0.0
+vllm:kv_cache_usage_perc{engine="0",model_name="bench"} 0.9918256130790191
+vllm:num_preemptions_total{engine="0",model_name="bench"} 5.0
+01:25:14
+vllm:num_requests_running{engine="0",model_name="bench"} 10.0
+vllm:num_requests_waiting{engine="0",model_name="bench"} 54.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="capacity"} 54.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="deferred"} 0.0
+vllm:kv_cache_usage_perc{engine="0",model_name="bench"} 0.9291553133514986
+vllm:num_preemptions_total{engine="0",model_name="bench"} 6.0
+01:25:19
+vllm:num_requests_running{engine="0",model_name="bench"} 10.0
+vllm:num_requests_waiting{engine="0",model_name="bench"} 54.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="capacity"} 54.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="deferred"} 0.0
+vllm:kv_cache_usage_perc{engine="0",model_name="bench"} 0.9564032697547684
+vllm:num_preemptions_total{engine="0",model_name="bench"} 6.0
+01:25:24
+vllm:num_requests_running{engine="0",model_name="bench"} 9.0
+vllm:num_requests_waiting{engine="0",model_name="bench"} 53.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="capacity"} 53.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="deferred"} 0.0
+vllm:kv_cache_usage_perc{engine="0",model_name="bench"} 0.8664850136239782
+vllm:num_preemptions_total{engine="0",model_name="bench"} 6.0
+01:25:29
+vllm:num_requests_running{engine="0",model_name="bench"} 11.0
+vllm:num_requests_waiting{engine="0",model_name="bench"} 53.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="capacity"} 53.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="deferred"} 0.0
+vllm:kv_cache_usage_perc{engine="0",model_name="bench"} 0.9836512261580381
+vllm:num_preemptions_total{engine="0",model_name="bench"} 6.0
+01:25:34
+vllm:num_requests_running{engine="0",model_name="bench"} 10.0
+vllm:num_requests_waiting{engine="0",model_name="bench"} 54.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="capacity"} 54.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="deferred"} 0.0
+vllm:kv_cache_usage_perc{engine="0",model_name="bench"} 0.9318801089918256
+vllm:num_preemptions_total{engine="0",model_name="bench"} 7.0
+01:25:39
+vllm:num_requests_running{engine="0",model_name="bench"} 10.0
+vllm:num_requests_waiting{engine="0",model_name="bench"} 54.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="capacity"} 54.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="deferred"} 0.0
+vllm:kv_cache_usage_perc{engine="0",model_name="bench"} 0.9509536784741144
+vllm:num_preemptions_total{engine="0",model_name="bench"} 7.0
+01:25:44
+vllm:num_requests_running{engine="0",model_name="bench"} 10.0
+vllm:num_requests_waiting{engine="0",model_name="bench"} 54.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="capacity"} 54.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="deferred"} 0.0
+vllm:kv_cache_usage_perc{engine="0",model_name="bench"} 0.9782016348773842
+vllm:num_preemptions_total{engine="0",model_name="bench"} 7.0
+01:25:49
+vllm:num_requests_running{engine="0",model_name="bench"} 9.0
+vllm:num_requests_waiting{engine="0",model_name="bench"} 49.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="capacity"} 49.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="deferred"} 0.0
+vllm:kv_cache_usage_perc{engine="0",model_name="bench"} 0.8174386920980926
+vllm:num_preemptions_total{engine="0",model_name="bench"} 7.0
+01:25:54
+vllm:num_requests_running{engine="0",model_name="bench"} 11.0
+vllm:num_requests_waiting{engine="0",model_name="bench"} 46.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="capacity"} 46.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="deferred"} 0.0
+vllm:kv_cache_usage_perc{engine="0",model_name="bench"} 0.997275204359673
+vllm:num_preemptions_total{engine="0",model_name="bench"} 7.0
+01:25:59
+vllm:num_requests_running{engine="0",model_name="bench"} 10.0
+vllm:num_requests_waiting{engine="0",model_name="bench"} 46.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="capacity"} 46.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="deferred"} 0.0
+vllm:kv_cache_usage_perc{engine="0",model_name="bench"} 0.9482288828337875
+vllm:num_preemptions_total{engine="0",model_name="bench"} 8.0
+01:26:04
+vllm:num_requests_running{engine="0",model_name="bench"} 10.0
+vllm:num_requests_waiting{engine="0",model_name="bench"} 46.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="capacity"} 46.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="deferred"} 0.0
+vllm:kv_cache_usage_perc{engine="0",model_name="bench"} 0.9782016348773842
+vllm:num_preemptions_total{engine="0",model_name="bench"} 8.0
+01:26:09
+vllm:num_requests_running{engine="0",model_name="bench"} 9.0
+vllm:num_requests_waiting{engine="0",model_name="bench"} 41.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="capacity"} 41.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="deferred"} 0.0
+vllm:kv_cache_usage_perc{engine="0",model_name="bench"} 0.8365122615803815
+vllm:num_preemptions_total{engine="0",model_name="bench"} 8.0
+01:26:14
+vllm:num_requests_running{engine="0",model_name="bench"} 11.0
+vllm:num_requests_waiting{engine="0",model_name="bench"} 35.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="capacity"} 35.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="deferred"} 0.0
+vllm:kv_cache_usage_perc{engine="0",model_name="bench"} 0.9863760217983651
+vllm:num_preemptions_total{engine="0",model_name="bench"} 8.0
+01:26:19
+vllm:num_requests_running{engine="0",model_name="bench"} 10.0
+vllm:num_requests_waiting{engine="0",model_name="bench"} 36.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="capacity"} 36.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="deferred"} 0.0
+vllm:kv_cache_usage_perc{engine="0",model_name="bench"} 0.9264305177111717
+vllm:num_preemptions_total{engine="0",model_name="bench"} 9.0
+01:26:24
+vllm:num_requests_running{engine="0",model_name="bench"} 10.0
+vllm:num_requests_waiting{engine="0",model_name="bench"} 36.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="capacity"} 36.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="deferred"} 0.0
+vllm:kv_cache_usage_perc{engine="0",model_name="bench"} 0.9536784741144414
+vllm:num_preemptions_total{engine="0",model_name="bench"} 9.0
+01:26:29
+vllm:num_requests_running{engine="0",model_name="bench"} 9.0
+vllm:num_requests_waiting{engine="0",model_name="bench"} 34.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="capacity"} 34.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="deferred"} 0.0
+vllm:kv_cache_usage_perc{engine="0",model_name="bench"} 0.8637602179836512
+vllm:num_preemptions_total{engine="0",model_name="bench"} 9.0
+01:26:34
+vllm:num_requests_running{engine="0",model_name="bench"} 11.0
+vllm:num_requests_waiting{engine="0",model_name="bench"} 25.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="capacity"} 25.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="deferred"} 0.0
+vllm:kv_cache_usage_perc{engine="0",model_name="bench"} 0.9809264305177112
+vllm:num_preemptions_total{engine="0",model_name="bench"} 9.0
+01:26:39
+vllm:num_requests_running{engine="0",model_name="bench"} 10.0
+vllm:num_requests_waiting{engine="0",model_name="bench"} 26.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="capacity"} 26.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="deferred"} 0.0
+vllm:kv_cache_usage_perc{engine="0",model_name="bench"} 0.9264305177111717
+vllm:num_preemptions_total{engine="0",model_name="bench"} 10.0
+01:26:44
+vllm:num_requests_running{engine="0",model_name="bench"} 10.0
+vllm:num_requests_waiting{engine="0",model_name="bench"} 26.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="capacity"} 26.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="deferred"} 0.0
+vllm:kv_cache_usage_perc{engine="0",model_name="bench"} 0.9564032697547684
+vllm:num_preemptions_total{engine="0",model_name="bench"} 10.0
+01:26:49
+vllm:num_requests_running{engine="0",model_name="bench"} 10.0
+vllm:num_requests_waiting{engine="0",model_name="bench"} 25.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="capacity"} 25.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="deferred"} 0.0
+vllm:kv_cache_usage_perc{engine="0",model_name="bench"} 0.9754768392370572
+vllm:num_preemptions_total{engine="0",model_name="bench"} 10.0
+01:26:54
+vllm:num_requests_running{engine="0",model_name="bench"} 9.0
+vllm:num_requests_waiting{engine="0",model_name="bench"} 19.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="capacity"} 19.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="deferred"} 0.0
+vllm:kv_cache_usage_perc{engine="0",model_name="bench"} 0.8228882833787465
+vllm:num_preemptions_total{engine="0",model_name="bench"} 10.0
+01:26:59
+vllm:num_requests_running{engine="0",model_name="bench"} 11.0
+vllm:num_requests_waiting{engine="0",model_name="bench"} 15.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="capacity"} 15.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="deferred"} 0.0
+vllm:kv_cache_usage_perc{engine="0",model_name="bench"} 0.9945504087193461
+vllm:num_preemptions_total{engine="0",model_name="bench"} 10.0
+01:27:04
+vllm:num_requests_running{engine="0",model_name="bench"} 10.0
+vllm:num_requests_waiting{engine="0",model_name="bench"} 16.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="capacity"} 16.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="deferred"} 0.0
+vllm:kv_cache_usage_perc{engine="0",model_name="bench"} 0.9318801089918256
+vllm:num_preemptions_total{engine="0",model_name="bench"} 11.0
+01:27:09
+vllm:num_requests_running{engine="0",model_name="bench"} 10.0
+vllm:num_requests_waiting{engine="0",model_name="bench"} 15.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="capacity"} 15.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="deferred"} 0.0
+vllm:kv_cache_usage_perc{engine="0",model_name="bench"} 0.9754768392370572
+vllm:num_preemptions_total{engine="0",model_name="bench"} 11.0
+01:27:14
+vllm:num_requests_running{engine="0",model_name="bench"} 9.0
+vllm:num_requests_waiting{engine="0",model_name="bench"} 12.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="capacity"} 12.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="deferred"} 0.0
+vllm:kv_cache_usage_perc{engine="0",model_name="bench"} 0.8501362397820164
+vllm:num_preemptions_total{engine="0",model_name="bench"} 11.0
+01:27:20
+vllm:num_requests_running{engine="0",model_name="bench"} 11.0
+vllm:num_requests_waiting{engine="0",model_name="bench"} 5.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="capacity"} 5.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="deferred"} 0.0
+vllm:kv_cache_usage_perc{engine="0",model_name="bench"} 0.9945504087193461
+vllm:num_preemptions_total{engine="0",model_name="bench"} 11.0
+01:27:25
+vllm:num_requests_running{engine="0",model_name="bench"} 10.0
+vllm:num_requests_waiting{engine="0",model_name="bench"} 5.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="capacity"} 5.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="deferred"} 0.0
+vllm:kv_cache_usage_perc{engine="0",model_name="bench"} 0.9237057220708447
+vllm:num_preemptions_total{engine="0",model_name="bench"} 12.0
+01:27:30
+vllm:num_requests_running{engine="0",model_name="bench"} 10.0
+vllm:num_requests_waiting{engine="0",model_name="bench"} 5.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="capacity"} 5.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="deferred"} 0.0
+vllm:kv_cache_usage_perc{engine="0",model_name="bench"} 0.9536784741144414
+vllm:num_preemptions_total{engine="0",model_name="bench"} 12.0
+01:27:35
+vllm:num_requests_running{engine="0",model_name="bench"} 10.0
+vllm:num_requests_waiting{engine="0",model_name="bench"} 5.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="capacity"} 5.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="deferred"} 0.0
+vllm:kv_cache_usage_perc{engine="0",model_name="bench"} 0.9809264305177112
+vllm:num_preemptions_total{engine="0",model_name="bench"} 12.0
+01:27:40
+vllm:num_requests_running{engine="0",model_name="bench"} 6.0
+vllm:num_requests_waiting{engine="0",model_name="bench"} 0.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="capacity"} 0.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="deferred"} 0.0
+vllm:kv_cache_usage_perc{engine="0",model_name="bench"} 0.547683923705722
+vllm:num_preemptions_total{engine="0",model_name="bench"} 12.0
+01:27:45
+vllm:num_requests_running{engine="0",model_name="bench"} 5.0
+vllm:num_requests_waiting{engine="0",model_name="bench"} 0.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="capacity"} 0.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="deferred"} 0.0
+vllm:kv_cache_usage_perc{engine="0",model_name="bench"} 0.4632152588555858
+vllm:num_preemptions_total{engine="0",model_name="bench"} 12.0
+01:27:50
+vllm:num_requests_running{engine="0",model_name="bench"} 5.0
+vllm:num_requests_waiting{engine="0",model_name="bench"} 0.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="capacity"} 0.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="bench",reason="deferred"} 0.0
+vllm:kv_cache_usage_perc{engine="0",model_name="bench"} 0.4904632152588556
+vllm:num_preemptions_total{engine="0",model_name="bench"} 12.0
