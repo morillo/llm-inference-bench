@@ -1,5 +1,7 @@
 # llm-inference-bench
 
+Total AWS cost of every number in this repository: **$3.39** (GPU instance $3.22, disk $0.13, public IPv4 address $0.02, Cost Explorer queries $0.02), from AWS Cost Explorer, December 2026.
+
 Reproducible LLM inference benchmark on a single NVIDIA L4 (AWS `g6.xlarge`, on-demand, us-east-1): **vLLM FP16 vs vLLM FP8 vs SGLang FP16** serving Qwen2.5-7B-Instruct, swept over request concurrency with one client (`vllm bench serve`) and one workload (1,024 input / 128 output tokens, closed loop). Plus a KV cache study (cache use sampled every second under load, context length, prefix caching) and four reproducible GPU failure drills with captured signatures and fixes.
 
 ## Results
