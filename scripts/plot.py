@@ -4,6 +4,7 @@
 Two chart sets, because the runs differ in one setting that changes the numbers:
   headline_*.png  prefix caching off: vllm-fp16-nopc, vllm-fp8-nopc, sglang-fp16-nopc (concurrency 1, 32, 64)
   sweep_*.png     prefix caching on (vLLM default): vllm-fp16, vllm-fp8, vllm-fp8-kv8 (concurrency 1 to 64)
+Runs on any other GPU (Phase 11) get their own set, named after the GPU, for example h100_*.png.
 Writes results/figures/*.png, results/summary.csv and results/summary.md.
 """
 import glob
@@ -35,7 +36,7 @@ for path in glob.glob("results/raw/*-c*.json"):
         "ttft_p99_ms": r["p99_ttft_ms"],
         "tpot_p50_ms": r["p50_tpot_ms"],
         "itl_p99_ms": r["p99_itl_ms"],
-        "gpu": r.get("gpu", ""),
+        "gpu": r.get("gpu", "") or "unknown",
         "engine_version": r.get("engine_version", ""),
     })
 df = pd.DataFrame(rows).sort_values(["prefix_caching", "config", "concurrency"])
@@ -50,14 +51,25 @@ COLORS = {
     "vllm-fp8-nopc": "#ff7f0e",
     "vllm-fp8-kv8": "#2ca02c",
     "sglang-fp16-nopc": "#9467bd",
+    "h100-qwen25-7b-fp16-nopc": "#1f77b4",
+    "h100-llama31-8b-fp16-nopc": "#d62728",
+    "h100-llama31-8b-fp8-nopc": "#8c564b",
 }
+# The L4 charts are the original project; every other GPU (Phase 11) gets its own set, so no chart mixes GPUs.
+l4 = df[df["gpu"] == "L4"]
 CHART_SETS = {
-    "headline": (df[df["prefix_caching"] == "off"], "prefix caching off"),
-    "sweep": (df[df["prefix_caching"] == "on"], "prefix caching on (vLLM default)"),
+    "headline": (l4[l4["prefix_caching"] == "off"], "prefix caching off", WORKLOAD),
+    "sweep": (l4[l4["prefix_caching"] == "on"], "prefix caching on (vLLM default)", WORKLOAD),
 }
+for gpu in sorted(set(df["gpu"]) - {"L4"}):
+    CHART_SETS[gpu.lower()] = (
+        df[(df["gpu"] == gpu) & (df["prefix_caching"] == "off")],
+        "prefix caching off; the model is in each line's name",
+        f"One NVIDIA {gpu}, 1,024 tokens in / 128 out",
+    )
 
 
-def chart(data, column, ylabel, filename, subtitle, log=False):
+def chart(data, column, ylabel, filename, subtitle, heading, log=False):
     fig, ax = plt.subplots(figsize=(7, 4.2))
     for config, group in data.groupby("config"):
         ax.plot(group["concurrency"], group[column], marker="o", label=config, color=COLORS.get(config))
@@ -68,7 +80,7 @@ def chart(data, column, ylabel, filename, subtitle, log=False):
         ax.set_yscale("log")
     ax.set_xlabel("concurrent requests")
     ax.set_ylabel(ylabel)
-    ax.set_title(f"{WORKLOAD}\n{subtitle}", fontsize=10)
+    ax.set_title(f"{heading}\n{subtitle}", fontsize=10)
     ax.grid(alpha=0.3)
     ax.legend()
     fig.tight_layout()
@@ -76,12 +88,12 @@ def chart(data, column, ylabel, filename, subtitle, log=False):
     plt.close(fig)
 
 
-for name, (data, subtitle) in CHART_SETS.items():
+for name, (data, subtitle, heading) in CHART_SETS.items():
     if data.empty:
         continue
-    chart(data, "out_tok_s", "output tokens / s", f"{name}_throughput.png", subtitle)
-    chart(data, "ttft_p99_ms", "TTFT p99 (ms, log scale)", f"{name}_ttft_p99.png", subtitle, log=True)
-    chart(data, "tpot_p50_ms", "TPOT p50 (ms per token)", f"{name}_tpot_p50.png", subtitle)
+    chart(data, "out_tok_s", "output tokens / s", f"{name}_throughput.png", subtitle, heading)
+    chart(data, "ttft_p99_ms", "TTFT p99 (ms, log scale)", f"{name}_ttft_p99.png", subtitle, heading, log=True)
+    chart(data, "tpot_p50_ms", "TPOT p50 (ms per token)", f"{name}_tpot_p50.png", subtitle, heading)
 
 table = df.drop(columns=["engine_version", "gpu"])
 with open("results/summary.md", "w") as f:
