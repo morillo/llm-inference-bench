@@ -42,6 +42,15 @@ df = pd.DataFrame(rows).sort_values(["prefix_caching", "config", "concurrency"])
 df.to_csv("results/summary.csv", index=False)
 
 WORKLOAD = "Qwen2.5-7B-Instruct on one NVIDIA L4, 1,024 tokens in / 128 out"
+# One fixed color per engine and precision, so the same configuration looks the same in every chart.
+COLORS = {
+    "vllm-fp16": "#1f77b4",
+    "vllm-fp16-nopc": "#1f77b4",
+    "vllm-fp8": "#ff7f0e",
+    "vllm-fp8-nopc": "#ff7f0e",
+    "vllm-fp8-kv8": "#2ca02c",
+    "sglang-fp16-nopc": "#9467bd",
+}
 CHART_SETS = {
     "headline": (df[df["prefix_caching"] == "off"], "prefix caching off"),
     "sweep": (df[df["prefix_caching"] == "on"], "prefix caching on (vLLM default)"),
@@ -51,7 +60,7 @@ CHART_SETS = {
 def chart(data, column, ylabel, filename, subtitle, log=False):
     fig, ax = plt.subplots(figsize=(7, 4.2))
     for config, group in data.groupby("config"):
-        ax.plot(group["concurrency"], group[column], marker="o", label=config)
+        ax.plot(group["concurrency"], group[column], marker="o", label=config, color=COLORS.get(config))
     ax.set_xscale("log", base=2)
     ax.set_xticks(sorted(data["concurrency"].unique()))
     ax.xaxis.set_major_formatter(mticker.ScalarFormatter())
