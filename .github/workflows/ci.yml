@@ -6,10 +6,21 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: { fetch-depth: 0 }
-      - { uses: gitleaks/gitleaks-action@v2, env: { GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}" } }
+      # Run the gitleaks program directly over the whole history. The packaged gitleaks-action
+      # fails on a repository's first push, because it scans from the parent of the first commit.
+      - name: gitleaks (secret scan, full history)
+        run: |
+          curl -sSfL https://github.com/gitleaks/gitleaks/releases/download/v8.24.3/gitleaks_8.24.3_linux_x64.tar.gz | tar -xz gitleaks
+          ./gitleaks git --redact --verbose .
       - uses: hashicorp/setup-terraform@v3
       - run: terraform -chdir=infra fmt -check -recursive
-      - run: terraform -chdir=infra init -backend=false && terraform -chdir=infra validate
+      # main.tf reads infra/keys/llm-bench.pub, which is gitignored; CI validates against a throwaway key.
+      - name: terraform validate
+        run: |
+          mkdir -p infra/keys
+          ssh-keygen -q -t ed25519 -N "" -f infra/keys/llm-bench
+          terraform -chdir=infra init -backend=false
+          terraform -chdir=infra validate
       - run: sudo apt-get update -q && sudo apt-get install -y shellcheck && shellcheck bench/*.sh drills/*.sh
       - uses: astral-sh/setup-uv@v5
       - run: uv sync --all-groups && uv run ruff check .
